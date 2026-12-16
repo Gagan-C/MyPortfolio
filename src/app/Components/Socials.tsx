@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { FaCamera, FaDiscord, FaGithub, FaKaggle, FaLinkedin, FaWordpress } from "react-icons/fa";
+import { FaDiscord, FaGithub, FaKaggle, FaLinkedin } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
 
 const Socials = () => {
